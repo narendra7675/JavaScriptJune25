@@ -1,0 +1,16 @@
+{
+  "name": "playwrightjune25",
+  "version": "1.0.0",
+  "description": "This is my javaScript practice project",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Narendra SDET",
+  "license": "ISC",
+  "prettier": {
+    "singleQuote": true,
+    "jsxSingleQuote": true
+  }
+}
